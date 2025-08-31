@@ -1,0 +1,17 @@
+{
+  "name": "ai-finops-dashboard",
+  "version": "1.0.0",
+  "description": "AI FinOps Dashboard for monitoring and optimizing AI costs across cloud providers",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["finops", "ai", "dashboard", "cost-optimization"],
+  "author": "",
+  "license": "MIT"
+} 
